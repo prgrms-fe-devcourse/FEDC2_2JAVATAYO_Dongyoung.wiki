@@ -1,0 +1,20 @@
+## Issues
+### Bug report
+- 템플릿에 맞게 Bug report를 작성한 후 아래와 같이 설정하고 제출해주세요
+  - `Assignees` - 담당 컴포넌트 및 페이지를 구현한 사람
+  - `Labels` - Bug
+  - `Projects` - 2JAVATAYOU
+
+### Feature request
+- 템플릿에 맞게 Feature request를 작성한 후 아래와 같이 설정하고 제출해주세요
+  - `Assignees` - 작성자
+  - `Labels`
+    - `Feature`, `Documentation`, `Refactor` 중 하나
+    - `우선순위: 급함`, `우선순위: 중간`, `우선순위: 낮음` 중 하나
+  - `Projects` - 2JAVATAYOU
+
+<br />
+
+## Pull requests
+- 하나의 이슈는 하나의 브랜치로 생성하며 브랜치의 이름은 `feature/#이슈번호`입니다. 이슈에 해당하는 개발이 완료되면 `develop` 브랜치로 PR을 템플릿에 맞게 작성하여 날립니다. (마지막에 `closes #이슈번호`를 잊지 말고 작성해주세요)
+- PR merge는 2명의 approved를 받아야만 할 수 있으므로 매일매일 팀원의 PR을 확인해주세요!
