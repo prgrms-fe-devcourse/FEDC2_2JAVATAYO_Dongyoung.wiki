@@ -3,7 +3,7 @@
 - 템플릿에 맞게 Bug report를 작성한 후 아래와 같이 설정하고 제출해주세요
   - `Assignees` - 담당 컴포넌트 및 페이지를 구현한 사람
   - `Labels` - Bug
-  - `Projects` - 2JAVATAYOU
+  - `Projects` - 2JAVATAYO
 
 ### Feature request
 - 템플릿에 맞게 Feature request를 작성한 후 아래와 같이 설정하고 제출해주세요
@@ -11,7 +11,7 @@
   - `Labels`
     - `Feature`, `Documentation`, `Refactor` 중 하나
     - `우선순위: 급함`, `우선순위: 중간`, `우선순위: 낮음` 중 하나
-  - `Projects` - 2JAVATAYOU
+  - `Projects` - 2JAVATAYO
 
 <br />
 
