@@ -1,1 +1,1 @@
-- [TypeScript 핸드북 번역](https://typescript-kr.github.io/)
+- [TypeScript 핸드북](https://www.typescriptlang.org/ko/docs/handbook/intro.html)
