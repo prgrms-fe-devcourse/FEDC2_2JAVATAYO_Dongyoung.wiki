@@ -1,2 +1,3 @@
 - [TypeScript 핸드북](https://www.typescriptlang.org/ko/docs/handbook/intro.html)
 - [Styled component props 넘기기 & 미디어쿼리](https://velog.io/@hwang-eunji/styled-component-typescript)
+- [enum vs. const assertion](https://engineering.linecorp.com/ko/blog/typescript-enum-tree-shaking/)
