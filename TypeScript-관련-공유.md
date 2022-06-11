@@ -1,3 +1,4 @@
 - [TypeScript 핸드북](https://www.typescriptlang.org/ko/docs/handbook/intro.html)
 - [Styled component props 넘기기 & 미디어쿼리](https://velog.io/@hwang-eunji/styled-component-typescript)
 - [enum vs. const assertion](https://engineering.linecorp.com/ko/blog/typescript-enum-tree-shaking/)
+- [useRef 사용 시 발생하는 Typescript 에러](https://driip.me/7126d5d5-1937-44a8-98ed-f9065a7c35b5)
