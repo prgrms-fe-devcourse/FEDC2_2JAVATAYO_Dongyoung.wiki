@@ -104,6 +104,8 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7Il9pZCI6IjYyYTBjZjBiYzg4MmJmM2E
   ```
 </details>
 
+<br />
+
 # Channel
 
 |채널명|_id|
@@ -115,6 +117,8 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7Il9pZCI6IjYyYTBjZjBiYzg4MmJmM2E
 |ai|62a6d99777ad437a6b8f362c|
 |designer|62a5b766c882bf3a287f968b|
 |guitar|62a5b76ac882bf3a287f968f|
+
+<br />
 
 # Post
 ## front
