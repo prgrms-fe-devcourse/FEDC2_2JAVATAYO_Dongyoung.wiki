@@ -1,4 +1,4 @@
-## Error 모음집
+# Error 모음집
 ### 🚨 오류
 
 ![image](https://user-images.githubusercontent.com/87519250/173713570-77a6b14e-802a-4709-ba25-0325780e215c.png)
